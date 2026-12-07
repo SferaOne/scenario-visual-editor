@@ -1,0 +1,30 @@
+{
+  "name": "scenario-visual-editor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^22.22.0 || >=24.11.0"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck",
+    "test": "node --import tsx tests/scenario.test.ts"
+  },
+  "dependencies": {
+    "@lucide/vue": "^1.84.0",
+    "ajv": "^8.17.1",
+    "fflate": "^0.8.2",
+    "nuxt": "^4.0.0",
+    "vue": "^3.5.0",
+    "vue-router": "^5.5.3",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "tsx": "^4.20.0",
+    "typescript": "~5.9.3",
+    "vue-tsc": "^3.2.0"
+  }
+}
